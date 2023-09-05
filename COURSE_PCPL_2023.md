@@ -10,7 +10,8 @@
     * [Введение в объектно-ориентированную и функциональную парадигмы программирования на примере решения задачи квадратного уравнения.](https://github.com/ugapanyuk/courses_current/blob/main/python/pdf/square_roots.pdf)
     * [Примеры кода.](https://github.com/ugapanyuk/BKIT_2022/tree/main/code/lect_1_projects)
     * [Язык Python.](https://github.com/ugapanyuk/BKIT_2022/)
-    * [Язык Python.](https://github.com/ugapanyuk/BKIT_2022/)
+    * [ООП на языке C#.](https://ugapanyuk.github.io/data/sharp_course_2017.zip)
+    * [Функциональное программирование на языке F#.](https://ugapanyuk.github.io/data/fp.pdf)
 
 
 ## Лабораторные работы:
