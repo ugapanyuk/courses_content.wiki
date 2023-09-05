@@ -9,6 +9,9 @@
     * [Парадигмы программирования.](https://ru.wikipedia.org/wiki/Парадигма_программирования)
     * [Введение в объектно-ориентированную и функциональную парадигмы программирования на примере решения задачи квадратного уравнения.](https://github.com/ugapanyuk/courses_current/blob/main/python/pdf/square_roots.pdf)
     * [Примеры кода.](https://github.com/ugapanyuk/BKIT_2022/tree/main/code/lect_1_projects)
+    * [Язык Python.](https://github.com/ugapanyuk/BKIT_2022/)
+    * [Язык Python.](https://github.com/ugapanyuk/BKIT_2022/)
+
 
 ## Лабораторные работы:
 1. Лабораторная работа №1. [Основные конструкции языка Python.](https://github.com/ugapanyuk/BKIT_2022/wiki/lab_python_intro) ( [Примеры кода](https://github.com/ugapanyuk/BKIT_2022/tree/main/code/lect_1_projects/SquareRootPython) )
