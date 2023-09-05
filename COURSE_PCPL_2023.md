@@ -12,6 +12,10 @@
     * [Язык Python.](https://github.com/ugapanyuk/BKIT_2022/)
     * [ООП на языке C#.](https://ugapanyuk.github.io/data/sharp_course_2017.zip)
     * [Функциональное программирование на языке F#.](https://ugapanyuk.github.io/data/fp.pdf)
+    * [Язык Лисп.](https://ru.wikipedia.org/wiki/Лисп)
+    * [Язык Пролог.](https://ru.wikipedia.org/wiki/Пролог_(язык_программирования))
+
+
 
 
 ## Лабораторные работы:
