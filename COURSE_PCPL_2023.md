@@ -34,6 +34,8 @@ _(Так как лекции записывались в аудитории, в�
 ## Лабораторные работы:
 1. Лабораторная работа №1. [Основные конструкции языка Python.](https://github.com/ugapanyuk/BKIT_2022/wiki/lab_python_intro) ( [Примеры кода](https://github.com/ugapanyuk/BKIT_2022/tree/main/code/lect_1_projects/SquareRootPython) )
 
+## Домашнее задание:
+* [Основной вариант домашнего задания.](https://github.com/ugapanyuk/courses_content/wiki/DZ)
 
 ## Рубежные контроли:
 1. Задание для РК №1. (будет опубликовано позже)
