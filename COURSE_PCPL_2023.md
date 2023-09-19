@@ -39,7 +39,8 @@ _(Так как лекции записывались в аудитории, в�
     * [Документация по ООП.](https://docs.python.org/3/tutorial/classes.html)
     * [Расширенные возможности объектно-ориентированного программирования в Python.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/oop/oop_adv.ipynb)
 
-5. Коллекции и их обработка. Введение в функциональное программирование.
+5. Коллекции и их обработка. Введение в функциональное программирование. 
+    * [Примеры использования технологии LINQ.](https://ugapanyuk.github.io/data/linq.zip)
 
 6. Метапрограммирование.
 
@@ -55,8 +56,8 @@ _(Так как лекции записывались в аудитории, в�
 
 1. Лабораторная работа №1. [Основные конструкции языка Python.](https://github.com/ugapanyuk/BKIT_2022/wiki/lab_python_intro) ( [Примеры кода](https://github.com/ugapanyuk/BKIT_2022/tree/main/code/lect_1_projects/SquareRootPython) )
 
-#### По языку F#:
-* Приведены в разделе 9.1 [пособия по языку F#.](https://ugapanyuk.github.io/data/fp.pdf)
+#### По языкам C# и F#:
+* Приведены в [отдельном документе.](https://ugapanyuk.github.io/data/lab_2kurs_2020.zip)
 
 #### По языку Python:
 1. Лабораторная работа. [Объектно-ориентированные возможности языка Python.](https://github.com/ugapanyuk/BKIT_2022/wiki/lab_python_oop) ( [Пример](https://github.com/ugapanyuk/BKIT_2022/tree/main/code/lab2_code) )
