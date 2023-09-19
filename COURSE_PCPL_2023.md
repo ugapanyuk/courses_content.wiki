@@ -36,7 +36,7 @@ _(Так как лекции записывались в аудитории, в�
 
 
 #### По языку Python:
-1. Лабораторная работа. [Объектно-ориентированные возможности языка Python.](https://github.com/ugapanyuk/BKIT_2022/wiki/lab_python_oop) ( [Пример](https://github.com/ugapanyuk/BKIT_2022/code/lab2_code) )
+1. Лабораторная работа. [Объектно-ориентированные возможности языка Python.](https://github.com/ugapanyuk/BKIT_2022/wiki/lab_python_oop) ( [Пример](https://github.com/ugapanyuk/BKIT_2022/tree/main/code/lab2_code) )
 1. Лабораторная работа. [Функциональные возможности языка Python.](https://github.com/ugapanyuk/BKIT_2022/wiki/lab_python_fp) - **В случае полного выполнения зачитывается за две лабораторные работы**
 1. Лабораторная работа. [Модульное тестирование в Python.](https://github.com/ugapanyuk/BKIT_2022/wiki/lab_python_test) 
 1. Лабораторная работа. [Шаблоны проектирования и модульное тестирование в Python.](https://github.com/ugapanyuk/BKIT_2021/wiki/lab_python_test) - **В случае полного выполнения зачитывается за две лабораторные работы**
