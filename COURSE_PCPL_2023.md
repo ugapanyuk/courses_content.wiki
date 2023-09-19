@@ -33,9 +33,9 @@ _(Так как лекции записывались в аудитории, в�
     * [История языка Python и основные ссылки.](https://github.com/ugapanyuk/BKIT_2022/wiki/python_intro)
     * [Используемые средства разработки.](https://github.com/ugapanyuk/BKIT_2022/wiki/IDE)
     * [Базовые конструкции языка Python.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/lect_1/python_lect_1.ipynb)
-Виртуальные окружения. Модули, пакеты.    
-* [Презентация.](https://github.com/ugapanyuk/BKIT_2022/blob/master/pdf/modules.pdf)
-    * [Примеры кода.](https://github.com/ugapanyuk/BKIT_2022/tree/main/code/lect2_code)
+    * Виртуальные окружения. Модули, пакеты.    
+        * [Презентация.](https://github.com/ugapanyuk/BKIT_2022/blob/master/pdf/modules.pdf)
+        * [Примеры кода.](https://github.com/ugapanyuk/BKIT_2022/tree/main/code/lect2_code)
     * [Документация по ООП.](https://docs.python.org/3/tutorial/classes.html)
     * [Расширенные возможности объектно-ориентированного программирования в Python.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/oop/oop_adv.ipynb)
 
