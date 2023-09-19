@@ -33,7 +33,11 @@ _(Так как лекции записывались в аудитории, в�
 
 ## Лабораторные работы:
 1. Лабораторная работа №1. [Основные конструкции языка Python.](https://github.com/ugapanyuk/BKIT_2022/wiki/lab_python_intro) ( [Примеры кода](https://github.com/ugapanyuk/BKIT_2022/tree/main/code/lect_1_projects/SquareRootPython) )
+    * Требования к отчетам по всем остальным ЛР такие же как и в ЛР-1. 
+    * Отчет (в исходном формате и в формате PDF), а также исходный код ЛР просьба разместить в Вашем репозитории на GitHub (или в любом другом облачном репозитории).
 
+#### По языку F#:
+* Приведены в разделе 9.1 [пособия по языку F#.](https://ugapanyuk.github.io/data/fp.pdf)
 
 #### По языку Python:
 1. Лабораторная работа. [Объектно-ориентированные возможности языка Python.](https://github.com/ugapanyuk/BKIT_2022/wiki/lab_python_oop) ( [Пример](https://github.com/ugapanyuk/BKIT_2022/tree/main/code/lab2_code) )
