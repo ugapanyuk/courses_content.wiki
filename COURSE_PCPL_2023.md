@@ -27,9 +27,24 @@ _(Так как лекции записывались в аудитории, в�
 
 2. [Введение в ООП на языке C#.](https://ugapanyuk.github.io/data/sharp_course_2017.zip)
 
+3. [Расширенные возможности объектно-ориентированного программирования в языке C#.](https://ugapanyuk.github.io/data/sharp_course_2017.zip)
 
+4. Введение в Python. Виртуальные окружения. Модули, пакеты. Введение в ООП.
+    * [История языка Python и основные ссылки.](https://github.com/ugapanyuk/BKIT_2022/wiki/python_intro)
+    * [Используемые средства разработки.](https://github.com/ugapanyuk/BKIT_2022/wiki/IDE)
+    * [Базовые конструкции языка Python.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/lect_1/python_lect_1.ipynb)
+    * [Презентация.](https://github.com/ugapanyuk/BKIT_2022/blob/master/pdf/modules.pdf)
+    * [Примеры кода.](https://github.com/ugapanyuk/BKIT_2022/tree/main/code/lect2_code)
+    * [Документация по ООП.](https://docs.python.org/3/tutorial/classes.html)
+    * [Расширенные возможности объектно-ориентированного программирования в Python.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/oop/oop_adv.ipynb)
 
+5. Коллекции и их обработка. Введение в функциональное программирование.
 
+6. Метапрограммирование.
+
+7. Введение в язык Rust.
+
+8. Введение в функциональное программирование на языке Haskell.
 
 ## Лабораторные работы:
 1. Лабораторная работа №1. [Основные конструкции языка Python.](https://github.com/ugapanyuk/BKIT_2022/wiki/lab_python_intro) ( [Примеры кода](https://github.com/ugapanyuk/BKIT_2022/tree/main/code/lect_1_projects/SquareRootPython) )
