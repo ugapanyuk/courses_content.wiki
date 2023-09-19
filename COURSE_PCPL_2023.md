@@ -57,7 +57,7 @@ _(Так как лекции записывались в аудитории, в�
 1. Лабораторная работа №1. [Основные конструкции языка Python.](https://github.com/ugapanyuk/BKIT_2022/wiki/lab_python_intro) ( [Примеры кода](https://github.com/ugapanyuk/BKIT_2022/tree/main/code/lect_1_projects/SquareRootPython) )
 
 #### По языкам C# и F#:
-* Приведены в [отдельном документе.](https://ugapanyuk.github.io/data/lab_2kurs_2020.zip)
+* Приведены в [отдельном документе.](https://github.com/ugapanyuk/courses_content/blob/main/tasks/labs_cf_sharp.pdf)
 
 #### По языку Python:
 1. Лабораторная работа. [Объектно-ориентированные возможности языка Python.](https://github.com/ugapanyuk/BKIT_2022/wiki/lab_python_oop) ( [Пример](https://github.com/ugapanyuk/BKIT_2022/tree/main/code/lab2_code) )
