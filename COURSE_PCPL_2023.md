@@ -35,7 +35,7 @@ _(Так как лекции записывались в аудитории, в�
 1. Лабораторная работа №1. [Основные конструкции языка Python.](https://github.com/ugapanyuk/BKIT_2022/wiki/lab_python_intro) ( [Примеры кода](https://github.com/ugapanyuk/BKIT_2022/tree/main/code/lect_1_projects/SquareRootPython) )
 
 
-### По языку Python:
+#### По языку Python:
 1. Лабораторная работа. [Объектно-ориентированные возможности языка Python.](https://github.com/ugapanyuk/BKIT_2022/wiki/lab_python_oop) ( [Пример](https://github.com/ugapanyuk/BKIT_2022/code/lab2_code) )
 1. Лабораторная работа. [Функциональные возможности языка Python.](https://github.com/ugapanyuk/BKIT_2022/wiki/lab_python_fp) - **В случае полного выполнения зачитывается за две лабораторные работы**
 1. Лабораторная работа. [Модульное тестирование в Python.](https://github.com/ugapanyuk/BKIT_2022/wiki/lab_python_test) 
@@ -44,7 +44,7 @@ _(Так как лекции записывались в аудитории, в�
 1. Лабораторная работа. [Разработка бота на основе конечного автомата для Telegram с использованием языка Python.](https://github.com/ugapanyuk/BKIT_2021/wiki/lab_bot2)
 
 
-### По языку Rust:
+#### По языку Rust:
 1. Лабораторная работа. [Разработка на языке программирования Rust.](https://github.com/ugapanyuk/BKIT_2022/wiki/lab_rust)
 
 
