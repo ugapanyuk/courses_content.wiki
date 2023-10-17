@@ -38,6 +38,9 @@ _(Так как лекции записывались в аудитории, в�
         * [Примеры кода.](https://github.com/ugapanyuk/BKIT_2022/tree/main/code/lect2_code)
     * [Документация по ООП.](https://docs.python.org/3/tutorial/classes.html)
     * [Расширенные возможности объектно-ориентированного программирования в Python.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/oop/oop_adv.ipynb)
+    * [Встроенные типы данных в Python.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/types_collections/built_in_types.ipynb)
+    * [Коллекции в Python.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/types_collections/collections.ipynb)
+    * [Функциональные возможности обработки коллекций.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/fp/fp_collections.ipynb)
 
 5. Коллекции и их обработка. Введение в функциональное программирование. 
     * [Примеры использования технологии LINQ.](https://ugapanyuk.github.io/data/linq.zip)
