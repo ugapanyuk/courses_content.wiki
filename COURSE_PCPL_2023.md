@@ -40,14 +40,25 @@ _(Так как лекции записывались в аудитории, в�
     * [Расширенные возможности объектно-ориентированного программирования в Python.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/oop/oop_adv.ipynb)
     * [Встроенные типы данных в Python.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/types_collections/built_in_types.ipynb)
     * [Коллекции в Python.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/types_collections/collections.ipynb)
+  
+5. Функциональное программирование в Python:
     * [Функциональные возможности обработки коллекций.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/fp/fp_collections.ipynb)
+    * [Параметры функций. Использование args, и kwargs.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/fp/args_kwargs.ipynb)
+    * [Декораторы функций.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/fp/decorators.ipynb)
+    * [Итераторы и генераторы.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/fp/iterators_generators.ipynb)
+    * [Контекстные менеджеры.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/fp/context_managers.ipynb)
+    * [Работа с файлами в Python.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/fp/files/files.ipynb)
+    * [Новые возможности функционального программирования в Python 3.10.](https://docs.python.org/3.10/whatsnew/3.10.html)
 
-5. Коллекции и их обработка. Введение в функциональное программирование. 
+6. Коллекции и их обработка. Введение в функциональное программирование. 
     * [Примеры использования технологии LINQ.](https://ugapanyuk.github.io/data/linq.zip)
+    * Библиотеки LINQ для Python:
+        * https://github.com/viralogic/py-enumerable
+        * https://github.com/Xython/Linq.py 
 
-6. Метапрограммирование.
+7. Метапрограммирование.
 
-7. Введение в язык Rust.
+8. Введение в язык Rust.
 
 8. Введение в функциональное программирование на языке Haskell.
 
