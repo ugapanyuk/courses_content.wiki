@@ -56,7 +56,7 @@ _(Так как лекции записывались в аудитории, в�
         * https://github.com/viralogic/py-enumerable
         * https://github.com/Xython/Linq.py 
 
-7. Метапрограммирование.
+7. [Введение в модульное тестирование и паттерны проектирования](https://github.com/ugapanyuk/courses_content/blob/main/pres/pcpl/test_pattern.pdf).
 
 8. Введение в язык Rust.
 
