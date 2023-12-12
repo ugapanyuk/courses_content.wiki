@@ -61,8 +61,15 @@ _(Так как лекции записывались в аудитории, в�
 8. [Функциональное программирование на языке F#.](https://ugapanyuk.github.io/data/fp.pdf)
 
 9. Введение в язык Rust.
+    * Перспективы языков программирования
+        * [stackoverflow](https://survey.stackoverflow.co/2023/#most-popular-technologies-language)
+        * [Индекс TIOBE](https://www.tiobe.com/tiobe-index/) __[пояснение](https://ru.wikipedia.org/wiki/Индекс_TIOBE)__
+    * [Введение в язык Rust.](https://github.com/ugapanyuk/courses_content/blob/main/pres/pcpl/rust_2023.pdf)
+    * [Программная платформа обработки метаграфов.](https://github.com/ugapanyuk/courses_content/blob/main/pres/pcpl/metagraph_project_2023.pdf)
 
-10. Введение в функциональное программирование на языке Haskell и автоматическое доказательство теорем. 
+
+
+
 
 ## Лабораторные работы:
 
@@ -95,8 +102,8 @@ _(Так как лекции записывались в аудитории, в�
 * Другие варианты домашнего задания по согласованию с преподавателем.
 
 ## Рубежные контроли:
-1. Задание для РК №1. (будет опубликовано позже)
-1. Задание для РК №2. (будет опубликовано позже)
+1. Задание для РК №1. 
+1. Задание для РК №2. 
 
 
 
