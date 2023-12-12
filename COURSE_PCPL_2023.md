@@ -61,14 +61,20 @@ _(Так как лекции записывались в аудитории, в�
 8. [Функциональное программирование на языке F#.](https://ugapanyuk.github.io/data/fp.pdf)
 
 9. Введение в язык Rust.
-    * Перспективы языков программирования
+    * Лисп, Пролог и метапрограммирование:
+        * [Метапрограммирование.](https://ru.wikipedia.org/wiki/Метапрограммирование)
+        * [Язык Лисп.](https://ru.wikipedia.org/wiki/Лисп)
+        * [Язык REBOL.](https://ru.wikipedia.org/wiki/REBOL)
+        * [Язык Пролог.](https://ru.wikipedia.org/wiki/Пролог_(язык_программирования))
+
+    * Перспективы языков программирования:
         * [stackoverflow](https://survey.stackoverflow.co/2023/#most-popular-technologies-language)
-        * [Индекс TIOBE](https://www.tiobe.com/tiobe-index/) __[пояснение](https://ru.wikipedia.org/wiki/Индекс_TIOBE)__
+        * [Индекс TIOBE](https://www.tiobe.com/tiobe-index/) _([пояснение](https://ru.wikipedia.org/wiki/Индекс_TIOBE) )_
+        * [Статья](https://vegibit.com/the-12-most-in-demand-programming-languages-in-2024/)
+
     * [Введение в язык Rust.](https://github.com/ugapanyuk/courses_content/blob/main/pres/pcpl/rust_2023.pdf)
+
     * [Программная платформа обработки метаграфов.](https://github.com/ugapanyuk/courses_content/blob/main/pres/pcpl/metagraph_project_2023.pdf)
-
-
-
 
 
 ## Лабораторные работы:
