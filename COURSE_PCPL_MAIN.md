@@ -2,9 +2,9 @@
 
 Осень 2024 года.
 
-Кафедра ИУ-5, 3 семестр
+Кафедра ИУ-5, 3 семестр.
 
-Кафедра ИБМ-3, 3 семестр
+Кафедра ИБМ-3, 3 семестр.
 
 **Лекции** - один раз в две недели.
 
@@ -19,7 +19,7 @@
 
 ## Лекции:
 
-#### [Видеотрансляции лекций на youtube (предыдущие годы).](https://www.youtube.com/playlist?list=PL9vFTJYocFHq47zM2dnjEGTsRy0OGQo61)  
+#### [Видеотрансляции лекций на youtube (2023 год).](https://www.youtube.com/playlist?list=PL9vFTJYocFHq47zM2dnjEGTsRy0OGQo61)  
 _(Так как лекции записывались в аудитории, возможны паузы, нечеткий звук, отсутствие отдельных фрагментов видео.)_ 
 
 
@@ -64,31 +64,29 @@ _(Так как лекции записывались в аудитории, в�
         * https://github.com/viralogic/py-enumerable
         * https://github.com/Xython/Linq.py 
 
-7. [Введение в модульное тестирование и паттерны проектирования](https://github.com/ugapanyuk/courses_content/blob/main/pres/pcpl/test_pattern.pdf).
+7. [Введение в модульное тестирование и паттерны проектирования.](https://github.com/ugapanyuk/courses_content/blob/main/pres/pcpl/test_pattern.pdf).
 
 8. [Функциональное программирование на языке F#.](https://ugapanyuk.github.io/data/fp.pdf)
 
-9. Введение в язык Rust.
-    * Лисп и метапрограммирование:
-        * [Метапрограммирование.](https://ru.wikipedia.org/wiki/Метапрограммирование)
-        * [Язык Лисп.](https://ru.wikipedia.org/wiki/Лисп)
-        * [Язык REBOL.](https://ru.wikipedia.org/wiki/REBOL)
-        * [Язык разметки YAML.](https://ru.wikipedia.org/wiki/YAML)
+9. [Введение в язык Rust.](https://github.com/ugapanyuk/courses_content/blob/main/pres/pcpl/rust_2023.pdf)
 
-    * Пролог и логическое программирование:
-        * [Язык Пролог.](https://ru.wikipedia.org/wiki/Пролог_(язык_программирования))
+10. Лисп и метапрограммирование:
+    * [Метапрограммирование.](https://ru.wikipedia.org/wiki/Метапрограммирование)
+    * [Язык Лисп.](https://ru.wikipedia.org/wiki/Лисп)
+    * [Язык REBOL.](https://ru.wikipedia.org/wiki/REBOL)
+    * [Язык разметки YAML.](https://ru.wikipedia.org/wiki/YAML)
 
-    * Перспективы языков программирования:
-        * [stackoverflow](https://survey.stackoverflow.co/2023/#most-popular-technologies-language)
-        * [Индекс TIOBE](https://www.tiobe.com/tiobe-index/) _([пояснение](https://ru.wikipedia.org/wiki/Индекс_TIOBE) )_
-        * [Статья](https://vegibit.com/the-12-most-in-demand-programming-languages-in-2024/)
+11. Пролог и логическое программирование:
+    * [Язык Пролог.](https://ru.wikipedia.org/wiki/Пролог_(язык_программирования))
 
-    * [Введение в язык Rust.](https://github.com/ugapanyuk/courses_content/blob/main/pres/pcpl/rust_2023.pdf)
-
-    * [Программная платформа обработки метаграфов.](https://github.com/ugapanyuk/courses_content/blob/main/pres/pcpl/metagraph_project_2023.pdf)
+12. Перспективы языков программирования:
+    * [stackoverflow](https://survey.stackoverflow.co/2023/#most-popular-technologies-language)
+    * [Индекс TIOBE](https://www.tiobe.com/tiobe-index/) _([пояснение](https://ru.wikipedia.org/wiki/Индекс_TIOBE) )_
 
 
 ## Лабораторные работы:
+
+Необходимо выполнить **любые шесть** лабораторных работ из следующего списка.
 
 * **Требования к отчетам по всем остальным ЛР такие же как и в ЛР-1.**
 * **Отчет (в исходном формате и в формате PDF), а также исходный код ЛР просьба разместить в Вашем репозитории на GitHub (или в любом другом облачном репозитории).**
@@ -110,8 +108,6 @@ _(Так как лекции записывались в аудитории, в�
 
 #### По языку Rust:
 1. Лабораторная работа. [Разработка на языке программирования Rust.](https://github.com/ugapanyuk/BKIT_2022/wiki/lab_rust)
-
-
 
 
 ## Домашнее задание:
