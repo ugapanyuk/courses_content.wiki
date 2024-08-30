@@ -19,7 +19,7 @@
 
 ## Лекции:
 
-#### [Видеотрансляции лекций на youtube (2023 год).](https://www.youtube.com/playlist?list=PL9vFTJYocFHq47zM2dnjEGTsRy0OGQo61)  
+#### [Видеотрансляции отдельных частей лекций на youtube (2023 год).](https://www.youtube.com/playlist?list=PL9vFTJYocFHq47zM2dnjEGTsRy0OGQo61)  
 _(Так как лекции записывались в аудитории, возможны паузы, нечеткий звук, отсутствие отдельных фрагментов видео.)_ 
 
 
