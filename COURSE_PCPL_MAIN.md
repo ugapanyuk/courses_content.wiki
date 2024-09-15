@@ -30,11 +30,7 @@
     * [Язык Лисп.](https://ru.wikipedia.org/wiki/Лисп)
     * [Язык Пролог.](https://ru.wikipedia.org/wiki/Пролог_(язык_программирования))
 
-2. [Введение в ООП на языке C#.](https://ugapanyuk.github.io/data/sharp_course_2017.zip)
-
-3. [Расширенные возможности объектно-ориентированного программирования в языке C#.](https://ugapanyuk.github.io/data/sharp_course_2017.zip)
-
-4. Введение в Python. Виртуальные окружения. Модули, пакеты. Введение в ООП.
+1. Введение в Python. Виртуальные окружения. Модули, пакеты. Введение в ООП.
     * [История языка Python и основные ссылки.](https://github.com/ugapanyuk/BKIT_2022/wiki/python_intro)
     * [Используемые средства разработки.](https://github.com/ugapanyuk/BKIT_2022/wiki/IDE)
     * [Базовые конструкции языка Python.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/lect_1/python_lect_1.ipynb)
@@ -46,7 +42,7 @@
     * [Встроенные типы данных в Python.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/types_collections/built_in_types.ipynb)
     * [Коллекции в Python.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/types_collections/collections.ipynb)
   
-5. Функциональное программирование в Python:
+1. Функциональное программирование в Python:
     * [Функциональные возможности обработки коллекций.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/fp/fp_collections.ipynb)
     * [Параметры функций. Использование args, и kwargs.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/fp/args_kwargs.ipynb)
     * [Декораторы функций.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/fp/decorators.ipynb)
@@ -55,28 +51,32 @@
     * [Работа с файлами в Python.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/fp/files/files.ipynb)
     * [Новые возможности функционального программирования в Python 3.10.](https://docs.python.org/3.10/whatsnew/3.10.html)
 
-6. Коллекции и их обработка. Введение в функциональное программирование. 
+1. [Введение в модульное тестирование и паттерны проектирования.](https://github.com/ugapanyuk/courses_content/blob/main/pres/pcpl/test_pattern.pdf).
+
+1. [Введение в ООП на языке C#.](https://ugapanyuk.github.io/data/sharp_course_2017.zip)
+
+1. [Расширенные возможности объектно-ориентированного программирования в языке C#.](https://ugapanyuk.github.io/data/sharp_course_2017.zip)
+
+1. Коллекции и их обработка. Введение в функциональное программирование. 
     * [Примеры использования технологии LINQ.](https://ugapanyuk.github.io/data/linq.zip)
     * Библиотеки LINQ для Python:
         * https://github.com/viralogic/py-enumerable
         * https://github.com/Xython/Linq.py 
 
-7. [Введение в модульное тестирование и паттерны проектирования.](https://github.com/ugapanyuk/courses_content/blob/main/pres/pcpl/test_pattern.pdf).
+1. [Функциональное программирование на языке F#.](https://ugapanyuk.github.io/data/fp.pdf)
 
-8. [Функциональное программирование на языке F#.](https://ugapanyuk.github.io/data/fp.pdf)
+1. [Введение в язык Rust.](https://github.com/ugapanyuk/courses_content/blob/main/pres/pcpl/rust_2023.pdf)
 
-9. [Введение в язык Rust.](https://github.com/ugapanyuk/courses_content/blob/main/pres/pcpl/rust_2023.pdf)
-
-10. Лисп и метапрограммирование:
+1. Лисп и метапрограммирование:
     * [Метапрограммирование.](https://ru.wikipedia.org/wiki/Метапрограммирование)
     * [Язык Лисп.](https://ru.wikipedia.org/wiki/Лисп)
     * [Язык REBOL.](https://ru.wikipedia.org/wiki/REBOL)
     * [Язык разметки YAML.](https://ru.wikipedia.org/wiki/YAML)
 
-11. Пролог и логическое программирование:
+1. Пролог и логическое программирование:
     * [Язык Пролог.](https://ru.wikipedia.org/wiki/Пролог_(язык_программирования))
 
-12. Перспективы языков программирования:
+1. Перспективы языков программирования:
     * [stackoverflow](https://survey.stackoverflow.co/2023/#most-popular-technologies-language)
     * [Индекс TIOBE](https://www.tiobe.com/tiobe-index/) _([пояснение](https://ru.wikipedia.org/wiki/Индекс_TIOBE) )_
 
