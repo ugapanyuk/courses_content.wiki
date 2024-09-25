@@ -30,6 +30,11 @@
     * [Язык Лисп.](https://ru.wikipedia.org/wiki/Лисп)
     * [Язык Пролог.](https://ru.wikipedia.org/wiki/Пролог_(язык_программирования))
 
+1. [ООП на языке C#.](https://ugapanyuk.github.io/data/sharp_course_2017.zip)
+    * Введение в ООП на языке C#.
+    * Расширенные возможности объектно-ориентированного программирования в языке C#.
+    * [Новые языковые конструкции C#.](https://learn.microsoft.com/ru-ru/dotnet/csharp/whats-new/csharp-13)
+
 1. Введение в Python. Виртуальные окружения. Модули, пакеты. Введение в ООП.
     * [История языка Python и основные ссылки.](https://github.com/ugapanyuk/BKIT_2022/wiki/python_intro)
     * [Используемые средства разработки.](https://github.com/ugapanyuk/BKIT_2022/wiki/IDE)
@@ -52,10 +57,6 @@
     * [Новые возможности функционального программирования в Python 3.10.](https://docs.python.org/3.10/whatsnew/3.10.html)
 
 1. [Введение в модульное тестирование и паттерны проектирования.](https://github.com/ugapanyuk/courses_content/blob/main/pres/pcpl/test_pattern.pdf).
-
-1. [Введение в ООП на языке C#.](https://ugapanyuk.github.io/data/sharp_course_2017.zip)
-
-1. [Расширенные возможности объектно-ориентированного программирования в языке C#.](https://ugapanyuk.github.io/data/sharp_course_2017.zip)
 
 1. Коллекции и их обработка. Введение в функциональное программирование. 
     * [Примеры использования технологии LINQ.](https://ugapanyuk.github.io/data/linq.zip)
