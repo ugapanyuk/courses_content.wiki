@@ -57,36 +57,11 @@
 1. [Введение в модульное тестирование и паттерны проектирования.](https://github.com/ugapanyuk/courses_content/blob/main/pres/pcpl/test_pattern.pdf).
 
 1. Получение данных с сайтов с использованием Python. Создание датасетов.
-
-
-
-1. Коллекции и их обработка. Введение в функциональное программирование. 
-    * [Примеры использования технологии LINQ.](https://ugapanyuk.github.io/data/linq.zip)
-    * Библиотеки LINQ для Python:
-        * https://github.com/viralogic/py-enumerable
-        * https://github.com/Xython/Linq.py 
-
-1. [Функциональное программирование на языке F#.](https://ugapanyuk.github.io/data/fp.pdf)
-
-1. [Введение в язык Rust.](https://github.com/ugapanyuk/courses_content/blob/main/pres/pcpl/rust_2023.pdf)
-
-1. Лисп и метапрограммирование:
-    * [Метапрограммирование.](https://ru.wikipedia.org/wiki/Метапрограммирование)
-    * [Язык Лисп.](https://ru.wikipedia.org/wiki/Лисп)
-    * [Язык REBOL.](https://ru.wikipedia.org/wiki/REBOL)
-    * [Язык разметки YAML.](https://ru.wikipedia.org/wiki/YAML)
-
-1. Пролог и логическое программирование:
-    * [Язык Пролог.](https://ru.wikipedia.org/wiki/Пролог_(язык_программирования))
-
-1. Перспективы языков программирования:
-    * [stackoverflow](https://survey.stackoverflow.co/2023/#most-popular-technologies-language)
-    * [Индекс TIOBE](https://www.tiobe.com/tiobe-index/) _([пояснение](https://ru.wikipedia.org/wiki/Индекс_TIOBE) )_
-
+    * [Введение в HTML.](https://ugapanyuk.github.io/data/html.zip)
+    * [Веб-скрейпинг.](https://ru.wikipedia.org/wiki/Веб-скрейпинг)
+    * [Библиотека BeautifulSoup.](http://bs4ru.geekwriter.ru/bs4ru.html)
 
 ## Лабораторные работы:
-
-Необходимо выполнить **любые шесть** лабораторных работ из следующего списка.
 
 * **Требования к отчетам по всем остальным ЛР такие же как и в ЛР-1.**
 * **Отчет (в исходном формате и в формате PDF), а также исходный код ЛР просьба разместить в Вашем репозитории на GitHub (или в любом другом облачном репозитории).**
