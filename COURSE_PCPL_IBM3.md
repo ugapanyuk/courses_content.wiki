@@ -28,11 +28,6 @@
     * [Язык Лисп.](https://ru.wikipedia.org/wiki/Лисп)
     * [Язык Пролог.](https://ru.wikipedia.org/wiki/Пролог_(язык_программирования))
 
-1. [ООП на языке C#.](https://ugapanyuk.github.io/data/sharp_course_2017.zip)
-    * Введение в ООП на языке C#.
-    * Расширенные возможности объектно-ориентированного программирования в языке C#.
-    * [Новые языковые конструкции C#.](https://learn.microsoft.com/ru-ru/dotnet/csharp/whats-new/csharp-13)
-
 1. Введение в Python. Виртуальные окружения. Модули, пакеты. Введение в ООП.
     * [История языка Python и основные ссылки.](https://github.com/ugapanyuk/BKIT_2022/wiki/python_intro)
     * [Используемые средства разработки.](https://github.com/ugapanyuk/BKIT_2022/wiki/IDE)
@@ -40,8 +35,13 @@
     * Виртуальные окружения. Модули, пакеты.    
         * [Презентация.](https://github.com/ugapanyuk/BKIT_2022/blob/master/pdf/modules.pdf)
         * [Примеры кода.](https://github.com/ugapanyuk/BKIT_2022/tree/main/code/lect2_code)
+
+1. ООП в Python.
     * [Документация по ООП.](https://docs.python.org/3/tutorial/classes.html)
     * [Расширенные возможности объектно-ориентированного программирования в Python.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/oop/oop_adv.ipynb)
+    * [Пример проекта ООП.](https://github.com/ugapanyuk/BKIT_2022/tree/main/code/lab2_code)
+
+1. Типы данных и коллекции в Python.
     * [Встроенные типы данных в Python.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/types_collections/built_in_types.ipynb)
     * [Коллекции в Python.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/types_collections/collections.ipynb)
   
@@ -55,6 +55,10 @@
     * [Новые возможности функционального программирования в Python 3.10.](https://docs.python.org/3.10/whatsnew/3.10.html)
 
 1. [Введение в модульное тестирование и паттерны проектирования.](https://github.com/ugapanyuk/courses_content/blob/main/pres/pcpl/test_pattern.pdf).
+
+1. Получение данных с сайтов с использованием Python. Создание датасетов.
+
+
 
 1. Коллекции и их обработка. Введение в функциональное программирование. 
     * [Примеры использования технологии LINQ.](https://ugapanyuk.github.io/data/linq.zip)
@@ -89,12 +93,7 @@
 * **В качестве ЛР возможно выполнение инициативных заданий по согласованию с преподавателем.**
 
 1. Лабораторная работа №1. [Основные конструкции языка Python.](https://github.com/ugapanyuk/BKIT_2022/wiki/lab_python_intro) ( [Примеры кода](https://github.com/ugapanyuk/BKIT_2022/tree/main/code/lect_1_projects/SquareRootPython) )
-
-#### По языкам C# и F#:
-* Приведены в [отдельном документе.](https://github.com/ugapanyuk/courses_content/blob/main/tasks/labs_cf_sharp.pdf)
-
-#### По языку Python:
-1. Лабораторная работа. [Объектно-ориентированные возможности языка Python.](https://github.com/ugapanyuk/BKIT_2022/wiki/lab_python_oop) ( [Пример](https://github.com/ugapanyuk/BKIT_2022/tree/main/code/lab2_code) )
+2. Лабораторная работа. [Объектно-ориентированные возможности языка Python.](https://github.com/ugapanyuk/BKIT_2022/wiki/lab_python_oop) ( [Пример](https://github.com/ugapanyuk/BKIT_2022/tree/main/code/lab2_code) )
 1. Лабораторная работа. [Функциональные возможности языка Python.](https://github.com/ugapanyuk/BKIT_2022/wiki/lab_python_fp) - **В случае полного выполнения зачитывается за две лабораторные работы**
 1. Лабораторная работа. [Модульное тестирование в Python.](https://github.com/ugapanyuk/BKIT_2022/wiki/lab_python_test) 
 1. Лабораторная работа. [Шаблоны проектирования и модульное тестирование в Python.](https://github.com/ugapanyuk/BKIT_2021/wiki/lab_python_test) - **В случае полного выполнения зачитывается за две лабораторные работы**
