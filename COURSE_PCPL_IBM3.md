@@ -18,7 +18,7 @@
 
 ## Лекции:
 
-1. Введение в парадигмы программирования на примере решения задачи квадратного уравнения.
+1. Введение в парадигмы программирования на примере решения задачи квадратного уравнения:
     * [Парадигмы программирования.](https://ru.wikipedia.org/wiki/Парадигма_программирования)
     * [Введение в объектно-ориентированную и функциональную парадигмы программирования на примере решения задачи квадратного уравнения.](https://github.com/ugapanyuk/courses_current/blob/main/python/pdf/square_roots.pdf)
         * [Примеры кода.](https://github.com/ugapanyuk/BKIT_2022/tree/main/code/lect_1_projects)
@@ -28,7 +28,7 @@
     * [Язык Лисп.](https://ru.wikipedia.org/wiki/Лисп)
     * [Язык Пролог.](https://ru.wikipedia.org/wiki/Пролог_(язык_программирования))
 
-1. Введение в Python. Виртуальные окружения. Модули, пакеты. Введение в ООП.
+1. Введение в Python. Виртуальные окружения. Модули, пакеты:
     * [История языка Python и основные ссылки.](https://github.com/ugapanyuk/BKIT_2022/wiki/python_intro)
     * [Используемые средства разработки.](https://github.com/ugapanyuk/BKIT_2022/wiki/IDE)
     * [Базовые конструкции языка Python.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/lect_1/python_lect_1.ipynb)
@@ -36,12 +36,12 @@
         * [Презентация.](https://github.com/ugapanyuk/BKIT_2022/blob/master/pdf/modules.pdf)
         * [Примеры кода.](https://github.com/ugapanyuk/BKIT_2022/tree/main/code/lect2_code)
 
-1. ООП в Python.
+1. ООП в Python:
     * [Документация по ООП.](https://docs.python.org/3/tutorial/classes.html)
     * [Расширенные возможности объектно-ориентированного программирования в Python.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/oop/oop_adv.ipynb)
     * [Пример проекта ООП.](https://github.com/ugapanyuk/BKIT_2022/tree/main/code/lab2_code)
 
-1. Типы данных и коллекции в Python.
+1. Типы данных и коллекции в Python:
     * [Встроенные типы данных в Python.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/types_collections/built_in_types.ipynb)
     * [Коллекции в Python.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/types_collections/collections.ipynb)
   
@@ -56,12 +56,28 @@
 
 1. [Введение в модульное тестирование и паттерны проектирования.](https://github.com/ugapanyuk/courses_content/blob/main/pres/pcpl/test_pattern.pdf).
 
-1. Получение данных с сайтов с использованием Python. Создание датасетов.
+1. Получение данных с сайтов с использованием Python. Создание датасетов:
     * [Введение в HTML.](https://ugapanyuk.github.io/data/html.zip)
     * [Веб-скрейпинг.](https://ru.wikipedia.org/wiki/Веб-скрейпинг)
     * [Библиотека BeautifulSoup.](http://bs4ru.geekwriter.ru/bs4ru.html)
 
+1. Библиотеки обработки данных для языка Python:
+    * [Презентация.](https://github.com/ugapanyuk/courses_current/blob/main/pres/tmo/data_libs_lect.pdf)
+    * [Введение в библиотеку Numpy.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/pandas/numpy_tutorial.ipynb)
+    * [Введение в библиотеку SciPy.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/pandas/scipy_tutorial.ipynb)
+    * [Введение в библиотеку Pandas.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/pandas/pandas_tutorial.ipynb)
+    * [Введение в библиотеку PandaSQL.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/pandas/pandasql_tutorial.ipynb)
+
+1. Разведочный анализ данных:
+    * [Инструментальные средства анализа данных.](https://github.com/ugapanyuk/courses_current/wiki/IDE) 
+    * [Средства и способы визуализации данных.](https://github.com/ugapanyuk/courses_current/wiki/VISUAL)
+    * [Наборы данных.](https://github.com/ugapanyuk/courses_current/wiki/DSLIST)
+    * [Разведочный анализ данных](https://ru.wikipedia.org/wiki/Разведочный_анализ_данных)
+    * [Пример разведочного анализа данных.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/eda/eda_visualization.ipynb)
+
 ## Лабораторные работы:
+
+Необходимо выполнить **любые шесть** лабораторных работ из следующего списка.
 
 * **Требования к отчетам по всем остальным ЛР такие же как и в ЛР-1.**
 * **Отчет (в исходном формате и в формате PDF), а также исходный код ЛР просьба разместить в Вашем репозитории на GitHub (или в любом другом облачном репозитории).**
@@ -74,14 +90,11 @@
 1. Лабораторная работа. [Шаблоны проектирования и модульное тестирование в Python.](https://github.com/ugapanyuk/BKIT_2021/wiki/lab_python_test) - **В случае полного выполнения зачитывается за две лабораторные работы**
 1. Лабораторная работа. [Разработка простого бота для Telegram с использованием языка Python.](https://github.com/ugapanyuk/BKIT_2021/wiki/lab_bot1)
 1. Лабораторная работа. [Разработка бота на основе конечного автомата для Telegram с использованием языка Python.](https://github.com/ugapanyuk/BKIT_2021/wiki/lab_bot2)
-
-
-#### По языку Rust:
-1. Лабораторная работа. [Разработка на языке программирования Rust.](https://github.com/ugapanyuk/BKIT_2022/wiki/lab_rust)
-
+1. Лабораторная работа. [Веб-скрейпинг](https://github.com/ugapanyuk/courses_content/wiki/lab_scrape)
+1. Лабораторная работа. [Разведочный анализ данных. Исследование и визуализация данных.](https://github.com/ugapanyuk/courses_current/wiki/LAB_TMO__EDA_VISUALIZATION)
 
 ## Домашнее задание:
-* [Основной вариант домашнего задания.](https://github.com/ugapanyuk/courses_content/wiki/DZ)
+* [Основной вариант домашнего задания.](https://github.com/ugapanyuk/courses_content/wiki/DZ_ibm3)
 * Другие варианты домашнего задания по согласованию с преподавателем.
 
 ## Рубежные контроли:
