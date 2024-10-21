@@ -45,6 +45,7 @@
     * [Формат JSON.](https://ru.wikipedia.org/wiki/JSON)
     * [Формат XML.](https://ru.wikipedia.org/wiki/XML)
     * [Формат RSS.](https://ru.wikipedia.org/wiki/RSS)
+    * [Формат CSV.](https://ru.wikipedia.org/wiki/CSV)
     * Пример данных:
         * https://rp5.ru/Погода_в_Москве_(центр,_Балчуг)
     * [Веб-скрейпинг.](https://ru.wikipedia.org/wiki/Веб-скрейпинг)
