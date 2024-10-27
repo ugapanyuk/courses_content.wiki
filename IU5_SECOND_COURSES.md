@@ -41,6 +41,7 @@
 1. [Введение в модульное тестирование и паттерны проектирования.](https://github.com/ugapanyuk/courses_content/blob/main/pres/pcpl/test_pattern.pdf).
 
 1. Получение данных с сайтов с использованием Python. Создание датасетов:
+    * [Формат HTML.](https://ru.wikipedia.org/wiki/HTML)
     * [Введение в HTML.](https://ugapanyuk.github.io/data/html.zip)
     * [Формат JSON.](https://ru.wikipedia.org/wiki/JSON)
     * [Формат XML.](https://ru.wikipedia.org/wiki/XML)
