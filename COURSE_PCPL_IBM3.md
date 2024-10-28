@@ -57,9 +57,24 @@
 1. [Введение в модульное тестирование и паттерны проектирования.](https://github.com/ugapanyuk/courses_content/blob/main/pres/pcpl/test_pattern.pdf).
 
 1. Получение данных с сайтов с использованием Python. Создание датасетов:
+    * [Формат HTML.](https://ru.wikipedia.org/wiki/HTML)
     * [Введение в HTML.](https://ugapanyuk.github.io/data/html.zip)
+    * [Формат JSON.](https://ru.wikipedia.org/wiki/JSON)
+    * [Формат XML.](https://ru.wikipedia.org/wiki/XML)
+    * [Формат RSS.](https://ru.wikipedia.org/wiki/RSS)
+    * [Формат CSV.](https://ru.wikipedia.org/wiki/CSV)
     * [Веб-скрейпинг.](https://ru.wikipedia.org/wiki/Веб-скрейпинг)
+    * Руководства:
+        * [Скрейпинг сайта с помощью Python.](https://tproger.ru/translations/skraping-sajta-s-pomoshhju-python-gajd-dlja-novichkov?ysclid=m2iscc5z93724808556)
+        * [Create your own dataset with BeautifulSoup.](https://www.kaggle.com/code/ankursingh12/create-your-own-dataset-with-beautifulsoup)
+        * [Руководство по веб-скрейпингу на Python (дополнительные библиотеки).](https://habr.com/ru/companies/ruvds/articles/796885/)
     * [Библиотека BeautifulSoup.](http://bs4ru.geekwriter.ru/bs4ru.html)
+    * [Библиотека Requests.](https://requests.readthedocs.io/en/latest/index.html)
+    * Пример данных:
+        * https://rp5.ru/Погода_в_Москве_(центр,_Балчуг)
+    * [Пример скрейпинга.](https://nbviewer.org/github/ugapanyuk/courses_current/blob/main/python/notebooks/scraping/scraping.ipynb)
+        * [Страница HTML.](https://github.com/ugapanyuk/courses_current/blob/main/python/notebooks/scraping/temp.txt)
+        * [Выходной датасет в формате CSV.](https://github.com/ugapanyuk/courses_current/blob/main/python/notebooks/scraping/weather.csv)
 
 1. Библиотеки обработки данных для языка Python:
     * [Презентация.](https://github.com/ugapanyuk/courses_current/blob/main/pres/tmo/data_libs_lect.pdf)
