@@ -75,10 +75,10 @@
 
 1. Библиотеки обработки данных для языка Python:
     * [Презентация.](https://github.com/ugapanyuk/courses_current/blob/main/pres/tmo/data_libs_lect.pdf)
-    * [Введение в библиотеку Numpy.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/pandas/numpy_tutorial.ipynb)
-    * [Введение в библиотеку SciPy.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/pandas/scipy_tutorial.ipynb)
-    * [Введение в библиотеку Pandas.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/pandas/pandas_tutorial.ipynb)
-    * [Введение в библиотеку PandaSQL.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/pandas/pandasql_tutorial.ipynb)
+    * [Введение в библиотеку Numpy.](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/pandas/numpy_tutorial.ipynb)
+    * [Введение в библиотеку SciPy.](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/pandas/scipy_tutorial.ipynb)
+    * [Введение в библиотеку Pandas.](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/pandas/pandas_tutorial.ipynb)
+    * [Введение в библиотеку PandaSQL.](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/pandas/pandasql_tutorial.ipynb)
 
 1. [Метод k-ближайших соседей.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/knn/knn.ipynb)
 
