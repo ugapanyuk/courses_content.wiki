@@ -80,9 +80,9 @@
     * [Введение в библиотеку Pandas.](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/pandas/pandas_tutorial.ipynb)
     * [Введение в библиотеку PandaSQL.](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/pandas/pandasql_tutorial.ipynb)
 
-1. [Метод k-ближайших соседей.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/knn/knn.ipynb)
+1. [Метод k-ближайших соседей.](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/knn/knn.ipynb)
 
-1. [Оценка качества моделей машинного обучения.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/metrics/metrics.ipynb)
+1. [Оценка качества моделей машинного обучения.](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/metrics/metrics.ipynb)
 
 1. [Подбор гиперпараметров модели и кросс-валидация.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/crossval/crossval.ipynb)
 
