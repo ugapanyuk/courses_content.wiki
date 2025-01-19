@@ -140,6 +140,10 @@
 - [Задание 2.](https://github.com/ugapanyuk/courses_current/wiki/TMO_NIRS)
     - [Опорный пример для выполнения задания.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ml_project_example/project_classification_regression.ipynb)
 
+
+## [Вопросы к экзамену](https://github.com/ugapanyuk/courses_current/wiki/EXAM_TMO_QUESTIONS_second)
+
+
 ## Полезные ссылки:
 1. [Карта методов scikit-learn.](https://scikit-learn.org/stable/tutorial/machine_learning_map/index.html)
 
