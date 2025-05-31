@@ -119,6 +119,8 @@
 
 1. Введение в рекомендательные системы.
     - [Примеры работы с моделью "мешка слов".](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/text/bag_of_words.ipynb)
+    - [Примеры предобработки текста.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/text/preprocess.ipynb)
+    - [Примеры работы с векторными представлениями слов.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/text/embeddings.ipynb)
     - [Введение в рекомендательные системы с использованием методов машинного обучения.](https://github.com/ugapanyuk/courses_current/blob/main/notebooks/recom/recom_tmo.ipynb)
 
 1. Создание веб-приложений для демонстрации моделей машинного обучения.
@@ -142,7 +144,7 @@
 
 
 ## Задания:
-- Задание 1. Соревнование на Kaggle.
+- Задание 1. Скрейпинг сайта с использованием Python.
 - [Задание 2.](https://github.com/ugapanyuk/courses_current/wiki/TMO_NIRS)
     - [Опорный пример для выполнения задания.](https://nbviewer.jupyter.org/github/ugapanyuk/courses_current/blob/main/notebooks/ml_project_example/project_classification_regression.ipynb)
 
