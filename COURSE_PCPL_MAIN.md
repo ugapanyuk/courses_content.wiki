@@ -20,8 +20,8 @@
 
 1. Введение в парадигмы программирования на примере решения задачи квадратного уравнения.
     * [Парадигмы программирования.](https://ru.wikipedia.org/wiki/Парадигма_программирования)
-    * [Введение в объектно-ориентированную и функциональную парадигмы программирования на примере решения задачи квадратного уравнения.](https://github.com/ugapanyuk/courses_current/blob/main/python/pdf/square_roots.pdf)
-        * [Примеры кода.](https://github.com/ugapanyuk/BKIT_2022/tree/main/code/lect_1_projects)
+    * [Введение в объектно-ориентированную и функциональную парадигмы программирования на примере решения задачи квадратного уравнения.](https://github.com/ugapanyuk/courses_current/blob/main/python/square_roots_2024/square_roots.pdf)
+        * [Примеры кода.](https://github.com/ugapanyuk/courses_current/tree/main/python/square_roots_2024/square_roots_code)
     * [Язык Python.](https://github.com/ugapanyuk/BKIT_2022/)
     * [ООП на языке C#.](https://ugapanyuk.github.io/data/sharp_course_2017.zip)
     * [Функциональное программирование на языке F#.](https://ugapanyuk.github.io/data/fp.pdf)
@@ -88,7 +88,7 @@
 * **Отчет (в исходном формате и в формате PDF), а также исходный код ЛР просьба разместить в Вашем репозитории на GitHub (или в любом другом облачном репозитории).**
 * **В качестве ЛР возможно выполнение инициативных заданий по согласованию с преподавателем.**
 
-1. Лабораторная работа №1. [Основные конструкции языка Python.](https://github.com/ugapanyuk/BKIT_2022/wiki/lab_python_intro) ( [Примеры кода](https://github.com/ugapanyuk/BKIT_2022/tree/main/code/lect_1_projects/SquareRootPython) )
+1. Лабораторная работа №1. [Основные конструкции языка Python.](https://github.com/ugapanyuk/BKIT_2022/wiki/lab_python_intro) ( [Примеры кода](https://github.com/ugapanyuk/courses_current/tree/main/python/square_roots_2024/square_roots_code/SquareRootPython) )
 
 #### По языкам C# и F#:
 * Приведены в [отдельном документе.](https://github.com/ugapanyuk/courses_content/blob/main/tasks/labs_cf_sharp.pdf)
