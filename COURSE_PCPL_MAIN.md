@@ -111,8 +111,8 @@
 * Другие варианты домашнего задания по согласованию с преподавателем.
 
 ## Рубежные контроли:
-1. Задание для РК №1. 
-1. Задание для РК №2. 
+1. [Задание для РК №1.](https://github.com/ugapanyuk/courses_current/blob/main/python/rk/pcpl/pcpl_rk_1.pdf) 
+1. [Задание для РК №2.](https://github.com/ugapanyuk/courses_current/blob/main/python/rk/pcpl/pcpl_rk_2.pdf) 
 
 
 
