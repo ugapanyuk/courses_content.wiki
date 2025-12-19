@@ -66,18 +66,25 @@
 
 1. [Введение в язык Rust.](https://github.com/ugapanyuk/courses_content/blob/main/pres/pcpl/rust_2023.pdf)
 
-1. Лисп и метапрограммирование:
-    * [Метапрограммирование.](https://ru.wikipedia.org/wiki/Метапрограммирование)
-    * [Язык Лисп.](https://ru.wikipedia.org/wiki/Лисп)
-    * [Язык REBOL.](https://ru.wikipedia.org/wiki/REBOL)
-    * [Язык разметки YAML.](https://ru.wikipedia.org/wiki/YAML)
+1. Лисп, Пролог, другие парадигмы
 
-1. Пролог и логическое программирование:
-    * [Язык Пролог.](https://ru.wikipedia.org/wiki/Пролог_(язык_программирования))
+    1. Лисп и метапрограммирование:
+        * [Метапрограммирование.](https://ru.wikipedia.org/wiki/Метапрограммирование)
+        * [Язык Лисп.](https://ru.wikipedia.org/wiki/Лисп)
+        * [Язык REBOL.](https://ru.wikipedia.org/wiki/REBOL)
+        * [Язык разметки YAML.](https://ru.wikipedia.org/wiki/YAML)
 
-1. Перспективы языков программирования:
-    * [stackoverflow](https://survey.stackoverflow.co/2023/#most-popular-technologies-language)
-    * [Индекс TIOBE](https://www.tiobe.com/tiobe-index/) _([пояснение](https://ru.wikipedia.org/wiki/Индекс_TIOBE) )_
+    1. Пролог и логическое программирование:
+        * [Язык Пролог.](https://ru.wikipedia.org/wiki/Пролог_(язык_программирования))
+
+    1. Лямбда-куб и доказательство теорем:
+        * [Лямбда-куб.](https://ru.wikipedia.org/wiki/Лямбда-куб)
+        * [Лямбда-куб - детальное описание.](https://github.com/ugapanyuk/courses_content/wiki/lambda-cube)
+
+    1. Перспективы языков программирования:
+
+        * [Топ языков программирования в 2025 году](https://habr.com/ru/companies/selectel/articles/951348/)
+        * [Индекс TIOBE](https://www.tiobe.com/tiobe-index/) _([пояснение](https://ru.wikipedia.org/wiki/Индекс_TIOBE) )_
 
 
 ## Лабораторные работы:
