@@ -79,7 +79,7 @@
 
     1. Лямбда-куб и доказательство теорем:
         * [Лямбда-куб.](https://ru.wikipedia.org/wiki/Лямбда-куб)
-        * [Лямбда-куб - детальное описание.](https://github.com/ugapanyuk/courses_content/wiki/lambda-cube)
+        * [Лямбда-куб - детальное описание.](https://github.com/ugapanyuk/courses_content/wiki/lambdacube)
 
     1. Перспективы языков программирования:
 
