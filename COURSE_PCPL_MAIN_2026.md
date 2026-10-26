@@ -20,34 +20,15 @@
 
 ## Лекции:
 
-1. Введение в парадигмы программирования на примере решения задачи квадратного уравнения.
-    * [Парадигмы программирования.](https://ru.wikipedia.org/wiki/Парадигма_программирования)
+1. Введение в парадигмы программирования.
+    * [Парадигмы программирования (лекция).](https://github.com/ugapanyuk/courses_content/blob/main/pres/pcpl/pcpl_lection_1.pdf)
+    * [Парадигмы программирования (википедия).](https://ru.wikipedia.org/wiki/Парадигма_программирования)
     * [Введение в объектно-ориентированную и функциональную парадигмы программирования на примере решения задачи квадратного уравнения.](https://github.com/ugapanyuk/courses_current/blob/main/python/square_roots_2024/square_roots.pdf)
         * [Примеры кода.](https://github.com/ugapanyuk/courses_current/tree/main/python/square_roots_2024/square_roots_code)
-    * [Язык Python.](https://github.com/ugapanyuk/BKIT_2022/)
-    * [ООП на языке C#.](https://ugapanyuk.github.io/data/sharp_course_2017.zip)
-    * [Функциональное программирование на языке F#.](https://ugapanyuk.github.io/data/fp.pdf)
-    * [Язык Лисп.](https://ru.wikipedia.org/wiki/Лисп)
-    * [Язык Пролог.](https://ru.wikipedia.org/wiki/Пролог_(язык_программирования))
-
-1. [ООП на языке C#.](https://ugapanyuk.github.io/data/sharp_course_2017.zip)
-    * Введение в ООП на языке C#.
-    * Расширенные возможности объектно-ориентированного программирования в языке C#.
-    * [Новые языковые конструкции C#.](https://learn.microsoft.com/ru-ru/dotnet/csharp/whats-new/csharp-13)
-
-1. Введение в Python. Виртуальные окружения. Модули, пакеты. Введение в ООП.
-    * [История языка Python и основные ссылки.](https://github.com/ugapanyuk/BKIT_2022/wiki/python_intro)
-    * [Используемые средства разработки.](https://github.com/ugapanyuk/BKIT_2022/wiki/IDE)
-    * [Базовые конструкции языка Python.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/lect_1/python_lect_1.ipynb)
-    * Виртуальные окружения. Модули, пакеты.    
-        * [Презентация.](https://github.com/ugapanyuk/BKIT_2022/blob/master/pdf/modules.pdf)
-        * [Примеры кода.](https://github.com/ugapanyuk/BKIT_2022/tree/main/code/lect2_code)
-    * [Документация по ООП.](https://docs.python.org/3/tutorial/classes.html)
-    * [Расширенные возможности объектно-ориентированного программирования в Python.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/oop/oop_adv.ipynb)
+ 
+1. Функциональное программирование в Python:
     * [Встроенные типы данных в Python.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/types_collections/built_in_types.ipynb)
     * [Коллекции в Python.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/types_collections/collections.ipynb)
-  
-1. Функциональное программирование в Python:
     * [Функциональные возможности обработки коллекций.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/fp/fp_collections.ipynb)
     * [Параметры функций. Использование args, и kwargs.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/fp/args_kwargs.ipynb)
     * [Декораторы функций.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/fp/decorators.ipynb)
@@ -55,39 +36,11 @@
     * [Контекстные менеджеры.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/fp/context_managers.ipynb)
     * [Работа с файлами в Python.](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2022/blob/main/notebooks/fp/files/files.ipynb)
     * [Новые возможности функционального программирования в Python 3.10.](https://docs.python.org/3.10/whatsnew/3.10.html)
-
-1. [Введение в модульное тестирование и паттерны проектирования.](https://github.com/ugapanyuk/courses_content/blob/main/pres/pcpl/test_pattern.pdf).
-
-1. Коллекции и их обработка. Введение в функциональное программирование. 
-    * [Примеры использования технологии LINQ.](https://ugapanyuk.github.io/data/linq.zip)
     * Библиотеки LINQ для Python:
         * https://github.com/viralogic/py-enumerable
         * https://github.com/Xython/Linq.py 
 
 1. [Функциональное программирование на языке F#.](https://ugapanyuk.github.io/data/fp.pdf)
-
-1. [Введение в язык Rust.](https://github.com/ugapanyuk/courses_content/blob/main/pres/pcpl/rust_2023.pdf)
-
-1. Лисп, Пролог, другие парадигмы
-
-    1. Лисп и метапрограммирование:
-        * [Метапрограммирование.](https://ru.wikipedia.org/wiki/Метапрограммирование)
-        * [Язык Лисп.](https://ru.wikipedia.org/wiki/Лисп)
-        * [Язык REBOL.](https://ru.wikipedia.org/wiki/REBOL)
-        * [Язык разметки YAML.](https://ru.wikipedia.org/wiki/YAML)
-
-    1. Пролог и логическое программирование:
-        * [Язык Пролог.](https://ru.wikipedia.org/wiki/Пролог_(язык_программирования))
-
-    1. Лямбда-куб и доказательство теорем:
-        * [Лямбда-куб.](https://ru.wikipedia.org/wiki/Лямбда-куб)
-        * [Лямбда-куб - детальное описание.](https://github.com/ugapanyuk/courses_content/wiki/lambdacube)
-
-    1. Перспективы языков программирования:
-
-        * [Топ языков программирования в 2025 году](https://habr.com/ru/companies/selectel/articles/951348/)
-        * [Индекс TIOBE](https://www.tiobe.com/tiobe-index/) _([пояснение](https://ru.wikipedia.org/wiki/Индекс_TIOBE) )_
-
 
 ## Лабораторные работы:
 
