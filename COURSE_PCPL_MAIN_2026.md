@@ -4,7 +4,7 @@
 
 Кафедра ИУ-5, 3 семестр.
 
-![Обложка дисциплины.](https://github.com/ugapanyuk/courses_content/blob/main/pres/pcpl/pcpl.pdf)
+### [Обложка дисциплины.](https://github.com/ugapanyuk/courses_content/blob/main/pres/pcpl/pcpl.pdf)
 
 **Лекции** - один раз в две недели.
 
