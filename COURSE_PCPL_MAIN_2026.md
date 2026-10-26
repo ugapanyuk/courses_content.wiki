@@ -48,28 +48,21 @@
     * https://www.jdoodle.com/ 
     * https://onecompiler.com/ 
 
-
 * **Требования к отчетам по всем остальным ЛР такие же как и в ЛР-1.**
 * **Отчет (в исходном формате и в формате PDF), а также исходный код ЛР просьба разместить в Вашем репозитории на GitVerse, SourceCraft, GitHub (или в любом другом облачном репозитории).**
 * **В качестве ЛР возможно выполнение инициативных заданий по согласованию с преподавателем.**
 
 1. Лабораторная работа №1. [Основные конструкции языка Python.](https://github.com/ugapanyuk/BKIT_2022/wiki/lab_python_intro) ( [Примеры кода](https://github.com/ugapanyuk/courses_current/tree/main/python/square_roots_2024/square_roots_code/SquareRootPython) )
 
-#### По языкам C# и F#:
-* Приведены в [отдельном документе.](https://github.com/ugapanyuk/courses_content/blob/main/tasks/labs_cf_sharp.pdf)
+1. Лабораторная работа №2. Асинхронное и параллельное программирование.
 
-#### По языку Python:
-1. Лабораторная работа. [Объектно-ориентированные возможности языка Python.](https://github.com/ugapanyuk/BKIT_2022/wiki/lab_python_oop) ( [Пример](https://github.com/ugapanyuk/BKIT_2022/tree/main/code/lab2_code) )
-1. Лабораторная работа. [Функциональные возможности языка Python.](https://github.com/ugapanyuk/BKIT_2022/wiki/lab_python_fp) - **В случае полного выполнения зачитывается за две лабораторные работы**
-1. Лабораторная работа. [Модульное тестирование в Python.](https://github.com/ugapanyuk/BKIT_2022/wiki/lab_python_test) 
-1. Лабораторная работа. [Шаблоны проектирования и модульное тестирование в Python.](https://github.com/ugapanyuk/BKIT_2021/wiki/lab_python_test) - **В случае полного выполнения зачитывается за две лабораторные работы**
-1. Лабораторная работа. [Разработка простого бота для Telegram с использованием языка Python.](https://github.com/ugapanyuk/BKIT_2021/wiki/lab_bot1)
-1. Лабораторная работа. [Разработка бота на основе конечного автомата для Telegram с использованием языка Python.](https://github.com/ugapanyuk/BKIT_2021/wiki/lab_bot2)
+1. Лабораторная работа №3. [Функциональные возможности языка Python.](https://github.com/ugapanyuk/BKIT_2022/wiki/lab_python_fp) 
 
+1. Лабораторная работа №4. Будет выложена позже.
 
-#### По языку Rust:
-1. Лабораторная работа. [Разработка на языке программирования Rust.](https://github.com/ugapanyuk/BKIT_2022/wiki/lab_rust)
+1. Лабораторная работа №5. Будет выложена позже.
 
+1. Лабораторная работа №6. Будет выложена позже.
 
 ## Домашнее задание:
 * [Основной вариант домашнего задания.](https://github.com/ugapanyuk/courses_content/wiki/DZ)
@@ -78,6 +71,3 @@
 ## Рубежные контроли:
 1. [Задание для РК №1.](https://github.com/ugapanyuk/courses_current/blob/main/python/rk/pcpl/pcpl_rk_1.pdf) 
 1. [Задание для РК №2.](https://github.com/ugapanyuk/courses_current/blob/main/python/rk/pcpl/pcpl_rk_2.pdf) 
-
-
-
